@@ -6,6 +6,9 @@ records available measurements for use-after-free (CWE-416, 459 cases)
 and double free (CWE-415, 962 cases). The other categories are listed in
 the inventory without measured scores.
 
+For results beyond these two weaknesses, see the
+[NIST SATE V per-CWE results](juliet-sate-v-results.md) on Juliet C/C++ 1.2.
+
 ## Published evaluation
 
 *An Empirical Study of Publicly Available Static Analysis Tools for Detecting
