@@ -1,12 +1,16 @@
 # Juliet memory safety benchmark results
 
-This page covers use-after-free (CWE-416) and double free (CWE-415). In
-the Juliet C/C++ 1.3 manifest, those categories contain 459 and 962
-cases, respectively.
+The [Juliet test inventory](juliet-test-inventory.md) lists all 118 CWE
+folders and 64,123 cases in the Juliet C/C++ 1.3 manifest. This page
+records available measurements for use-after-free (CWE-416, 459 cases)
+and double free (CWE-415, 962 cases). The other categories are listed in
+the inventory without measured scores.
 
 ## Published evaluation
 
-The study by Hovhannisyan et al. evaluated 11 publicly available tools
+*An Empirical Study of Publicly Available Static Analysis Tools for Detecting
+Use-After-Free and Double-Free Vulnerabilities* by Hovhannisyan et al.
+evaluated 11 publicly available tools
 on Juliet and on real-world cases. Its abstract reports the following
 Juliet true positive rates. The abstract leaves out the full per-tool
 table and the case counts for these measurements.
@@ -45,4 +49,6 @@ making those definitions visible in one translation unit. The additional
 19.1.7 on Debian 13, while the current bootstrap image provides Clang 14
 alongside the LLVM 14 toolchain required by IKOS 3.5.
 
-[Juliet C/C++ 1.3 archive](https://samate.nist.gov/SARD/test-suites/112)
+[Original NIST SARD Juliet C/C++ 1.3 archive](https://samate.nist.gov/SARD/test-suites/112) ·
+[Clang experiment method and case-level TSVs](https://github.com/unseon/qt-safe-coder/blob/132bb73/docs/juliet-uaf.md#clang-with-support-and-companion-definitions-visible) ·
+[Clang comparison runner](https://github.com/unseon/qt-safe-coder/blob/132bb73/tests/juliet_clang_comparison.py)
