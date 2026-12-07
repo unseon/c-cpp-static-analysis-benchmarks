@@ -5,6 +5,8 @@ Reproducible benchmarks for C and C++ static analyzers across multiple datasets.
 [Juliet memory safety results](docs/juliet-memory-safety-results.md) summarizes published
 findings and a separate Clang visibility experiment.
 
+[Full Juliet test inventory](docs/juliet-test-inventory.md) lists all 118 CWE folders and their case counts.
+
 ## Get Juliet C/C++ 1.3
 
 Run from the repository root with Python 3.11 or newer.
