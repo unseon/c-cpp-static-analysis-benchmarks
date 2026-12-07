@@ -11,26 +11,9 @@ For results beyond these two weaknesses, see the
 
 ## Published evaluation
 
-*An Empirical Study of Publicly Available Static Analysis Tools for Detecting
-Use-After-Free and Double-Free Vulnerabilities* by Hovhannisyan et al.
-evaluated 11 publicly available tools
-on Juliet and on real-world cases. Its abstract reports the following
-Juliet true positive rates. The abstract leaves out the full per-tool
-table and the case counts for these measurements.
-
-| Language | Weakness | Tool | Reported true positive rate |
-| --- | --- | --- | ---: |
-| C | Use-after-free | Frama-C | 100% |
-| C | Double free | CBMC, Symbiotic, CPAchecker | 100% each |
-| C++ | Use-after-free | IKOS | 84.42% |
-| C++ | Double free | KLEE | 98.63% |
-
-The abstract also names SVF and Clang Static Analyzer with CodeChecker
-when discussing the real-world evaluation. Its Juliet rates apply to
-the specific language and weakness shown in each row.
-
-[Study abstract in Crossref](https://api.crossref.org/works/10.2139/ssrn.7383641) ·
-[DOI](https://doi.org/10.2139/ssrn.7383641)
+[Hovhannisyan et al. reported results by tool name](hovhannisyan-static-analysis-study.md)
+for Juliet use-after-free and double free, including IKOS, Frama-C, CBMC,
+Symbiotic, CPAchecker, and KLEE.
 
 ## Clang Static Analyzer 19.1.7 on Juliet 1.3 CWE-416
 

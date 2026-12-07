@@ -5,8 +5,11 @@ Reproducible benchmarks for C and C++ static analyzers across multiple datasets.
 [NIST SATE V results](docs/juliet-sate-v-results.md) lists published recall
 for 76 CWE categories on Juliet C/C++ 1.2.
 
-[Juliet memory safety results](docs/juliet-memory-safety-results.md) summarizes published
-findings and a separate Clang visibility experiment.
+[Published results by tool name](docs/hovhannisyan-static-analysis-study.md)
+covers Hovhannisyan et al.’s UAF and double-free study.
+
+[Juliet memory safety results](docs/juliet-memory-safety-results.md)
+includes the Clang visibility experiment.
 
 [Full Juliet test inventory](docs/juliet-test-inventory.md) lists all 118 CWE folders and their case counts.
 
